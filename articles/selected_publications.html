@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selected publications — Fedor V. Fomin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16191F; --body:#3C434D; --muted:#59616E; --rule:#E3E5E8;
+  --bg:#FFFFFF; --hover:#F2F5F6; --accent:#0B5F73; --accent-dark:#073F4C;
+  --serif:Newsreader, Georgia, serif;
+  --sans:'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+.wrap{max-width:1120px;margin:0 auto;padding:72px 24px 96px}
+header{display:flex;flex-direction:column;gap:20px;padding-bottom:48px;border-bottom:1px solid var(--rule)}
+.kicker{font-size:14px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(40px,6vw,56px);line-height:1.05;letter-spacing:-.01em}
+.lead{margin:0;max-width:680px;font-size:18px;color:var(--body)}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:32px 0 56px}
+nav a{flex:1 1 300px;display:flex;gap:14px;align-items:baseline;padding:12px 14px;min-height:44px;border:1px solid var(--rule);border-radius:6px;text-decoration:none;color:var(--ink);font-size:15px}
+nav a:hover{background:var(--hover);color:var(--ink)}
+.num{font-variant-numeric:tabular-nums;font-weight:600;font-size:14px;letter-spacing:.06em;color:var(--accent)}
+section{display:flex;flex-wrap:wrap;gap:24px 56px;padding:48px 0;border-top:1px solid var(--rule);scroll-margin-top:16px}
+.meta{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px}
+h2{margin:0;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.15}
+.blurb{margin:0;font-size:15px;color:var(--muted)}
+ol{flex:999 1 560px;min-width:0;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:28px}
+li{display:flex;gap:20px}
+.year{flex:0 0 44px;font-variant-numeric:tabular-nums;font-size:14px;font-weight:500;color:var(--muted);padding-top:3px}
+.entry{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
+.title{font-family:var(--serif);font-size:20px;line-height:1.3;font-weight:500;color:var(--ink);text-decoration:none}
+.title:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.authors{font-size:15px;color:var(--body)}
+.venue{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--muted)}
+.venue em{font-style:italic}
+.conf{font-weight:500;letter-spacing:.02em;color:var(--body)}
+.links{display:flex;gap:12px}
+.links a{font-weight:500}
+footer{margin-top:24px;padding-top:32px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+@media (max-width:560px){ li{gap:12px} .year{flex-basis:38px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Fedor V. Fomin · University of Bergen</div>
+  <h1>Selected publications</h1>
+  <p class="lead">The complete list of journal publications is <a href="https://fedorvf.github.io/articles/full_fvf_publications.html">here</a>.</p>
+</header>
+
+<nav aria-label="Topics">
+  <a href="#bidimensionality"><span class="num">01</span>Bidimensionality and subexponential algorithms</a>
+  <a href="#kernelization"><span class="num">02</span>Kernelization</a>
+  <a href="#exact"><span class="num">03</span>Exact exponential algorithms</a>
+  <a href="#width"><span class="num">04</span>Treewidth and width parameters</a>
+  <a href="#graphalg"><span class="num">05</span>Graph algorithms</a>
+  <a href="#modification"><span class="num">06</span>Graph modification</a>
+  <a href="#metatheorems"><span class="num">07</span>Algorithmic meta-theorems</a>
+  <a href="#extremal"><span class="num">08</span>Algorithmic extremal combinatorics</a>
+  <a href="#cycles"><span class="num">09</span>Cuts and cycles</a>
+  <a href="#graphtheory"><span class="num">10</span>Graph theory</a>
+  <a href="#matroids"><span class="num">11</span>Matroids and algebraic methods</a>
+  <a href="#clustering"><span class="num">12</span>Clustering and low-rank approximation</a>
+  <a href="#combopt"><span class="num">13</span>Combinatorial optimization</a>
+  <a href="#geometry"><span class="num">14</span>Computational geometry</a>
+  <a href="#lowerbounds"><span class="num">15</span>Lower bounds and fine-grained complexity</a>
+  <a href="#searching"><span class="num">16</span>Graph searching and games</a>
+</nav>
+
+<main>
+
+<section id="bidimensionality">
+  <div class="meta"><div class="num">01</div><h2>Bidimensionality and subexponential algorithms</h2>
+  <p class="blurb">Grid-minor theory as an algorithmic tool: subexponential parameterized algorithms, EPTASes and linear kernels on planar and H-minor-free graphs.</p></div>
+  <ol>
+    <li><div class="year">2026</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2510.13335">Tight parameterized (in)tractability of layered crossing minimization: subexponential algorithms and kernelization</a><div class="authors">F. V. Fomin, P. A. Golovach, T. Inamdar, S. Saurabh, M. Zehavi</div><div class="venue"><span class="conf">SODA 2026</span><span class="links"><a href="https://arxiv.org/abs/2510.13335">arXiv</a></span></div></div></li>
+    <li><div class="year">2022</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2022/2022e.pdf">Subexponential parameterized algorithms for planar and apex-minor-free graphs via low treewidth pattern covering</a><div class="authors">F. V. Fomin, D. Lokshtanov, D. Marx, M. Pilipczuk, M. Pilipczuk, S. Saurabh</div><div class="venue"><em>SIAM J. Comput. 51 (2022)</em><span class="links"><a href="https://fedorvf.github.io/articles/2022/2022e.pdf">PDF</a><a href="https://doi.org/10.1137/19M1262504">DOI</a></span></div></div></li>
+    <li><div class="year">2018</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2018/2018j.pdf">Excluded grid minors and efficient polynomial-time approximation schemes</a><div class="authors">F. V. Fomin, D. Lokshtanov, S. Saurabh</div><div class="venue"><em>J. ACM 65 (2018)</em><span class="links"><a href="https://fedorvf.github.io/articles/2018/2018j.pdf">PDF</a><a href="https://doi.org/10.1145/3154833">DOI</a></span></div></div></li>
+   
+    <li><div class="year">2005</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2005/2005e.pdf">Subexponential parameterized algorithms on bounded-genus graphs and H-minor-free graphs</a><div class="authors">E. D. Demaine, F. V. Fomin, M. Hajiaghayi, D. M. Thilikos</div><div class="venue"><em>J. ACM 52 (2005)</em><span class="links"><a href="https://fedorvf.github.io/articles/2005/2005e.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2005</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2005/2005c.pdf">Fixed-parameter algorithms for (k,r)-center in planar graphs and map graphs</a><div class="authors">E. D. Demaine, F. V. Fomin, M. Hajiaghayi, D. M. Thilikos</div><div class="venue"><em>ACM Trans. Algorithms 1 (2005)</em><span class="links"><a href="https://fedorvf.github.io/articles/2005/2005c.pdf">PDF</a><a href="https://doi.org/10.1145/1077464.1077468">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="kernelization">
+  <div class="meta"><div class="num">02</div><h2>Kernelization</h2>
+  <p class="blurb">Polynomial-time preprocessing with provable size guarantees, from meta-theorems on sparse graphs to kernels for hitting and packing problems.</p></div>
+  <ol>
+      <li><div class="year">2020</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2020/2020k.pdf">Bidimensionality and kernels</a><div class="authors">F. V. Fomin, D. Lokshtanov, S. Saurabh, D. M. Thilikos</div><div class="venue"><em>SIAM J. Comput. 49 (2020)</em><span class="links"><a href="https://fedorvf.github.io/articles/2020/2020k.pdf">PDF</a><a href="https://doi.org/10.1137/16M1080264">DOI</a></span></div></div></li>
+    <li><div class="year">2019</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2019/2019g.pdf">Subquadratic kernels for implicit 3-Hitting Set and 3-Set Packing problems</a><div class="authors">F. V. Fomin, T.-N. Le, D. Lokshtanov, S. Saurabh, S. Thomassé, M. Zehavi</div><div class="venue"><em>ACM Trans. Algorithms 15 (2019)</em><span class="links"><a href="https://fedorvf.github.io/articles/2019/2019g.pdf">PDF</a><a href="https://doi.org/10.1145/3293466">DOI</a></span></div></div></li>
+    <li><div class="year">2018</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2018/2018i.pdf">Kernels for (connected) dominating set on graphs with excluded topological minors</a><div class="authors">F. V. Fomin, D. Lokshtanov, S. Saurabh, D. M. Thilikos</div><div class="venue"><em>ACM Trans. Algorithms 14 (2018)</em><span class="links"><a href="https://fedorvf.github.io/articles/2018/2018i.pdf">PDF</a><a href="https://doi.org/10.1145/3155298">DOI</a></span></div></div></li>
+    <li><div class="year">2016</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2016/2016a.pdf">(Meta) kernelization</a><div class="authors">H. L. Bodlaender, F. V. Fomin, D. Lokshtanov, E. Penninkx, S. Saurabh, D. M. Thilikos</div><div class="venue"><em>J. ACM 63 (2016)</em><span class="links"><a href="https://fedorvf.github.io/articles/2016/2016a.pdf">PDF</a><a href="https://doi.org/10.1145/2973749">DOI</a></span></div></div></li>
+    <li><div class="year">2012</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2012/2012i.pdf">Kernel(s) for problems with no kernel: on out-trees with many leaves</a><div class="authors">D. Binkele-Raible, H. Fernau, F. V. Fomin, D. Lokshtanov, S. Saurabh, Y. Villanger</div><div class="venue"><em>ACM Trans. Algorithms 8 (2012)</em><span class="links"><a href="https://fedorvf.github.io/articles/2012/2012i.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2012</div><div class="entry"><a class="title" href="https://arxiv.org/abs/1204.4230">Planar ℱ-deletion: approximation, kernelization and optimal FPT algorithms</a><div class="authors">F. V. Fomin, D. Lokshtanov, N. Misra, S. Saurabh</div><div class="venue"><span class="conf">FOCS 2012</span><span class="links"><a href="https://arxiv.org/abs/1204.4230">arXiv</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="exact">
+  <div class="meta"><div class="num">03</div><h2>Exact exponential algorithms</h2>
+  <p class="blurb">Beating brute force for NP-hard problems: measure &amp; conquer, monotone local search, potential maximal cliques, counting via homomorphisms, and combinatorial bounds on minimal dominating sets.</p></div>
+  <ol>
+    <li><div class="year">2019</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2019/2019f.pdf">Exact algorithms via monotone local search</a><div class="authors">F. V. Fomin, S. Gaspers, D. Lokshtanov, S. Saurabh</div><div class="venue"><em>J. ACM 66 (2019)</em><span class="links"><a href="https://fedorvf.github.io/articles/2019/2019f.pdf">PDF</a><a href="https://doi.org/10.1145/3284176">DOI</a></span></div></div></li>
+    <li><div class="year">2013</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2013/2013c.pdf">Exact exponential algorithms</a><div class="authors">F. V. Fomin, P. Kaski</div><div class="venue"><em>Commun. ACM 56 (2013)</em><span class="links"><a href="https://fedorvf.github.io/articles/2013/2013c.pdf">PDF</a><a href="https://doi.org/10.1145/2428556.2428575">DOI</a></span></div></div></li>
+    <li><div class="year">2012</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2012/2012k.pdf">On exact algorithms for treewidth</a><div class="authors">H. L. Bodlaender, F. V. Fomin, A. M. C. A. Koster, D. Kratsch, D. M. Thilikos</div><div class="venue"><em>ACM Trans. Algorithms 9 (2012)</em><span class="links"><a href="https://fedorvf.github.io/articles/2012/2012k.pdf">PDF</a><a href="https://doi.org/10.1145/2390176.2390188">DOI</a></span></div></div></li>
+    <li><div class="year">2012</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2012/2012f.pdf">Counting subgraphs via homomorphisms</a><div class="authors">O. Amini, F. V. Fomin, S. Saurabh</div><div class="venue"><em>SIAM J. Discrete Math. 26 (2012)</em><span class="links"><a href="https://fedorvf.github.io/articles/2012/2012f.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2009</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2009/2009e.pdf">A measure &amp; conquer approach for the analysis of exact algorithms</a><div class="authors">F. V. Fomin, F. Grandoni, D. Kratsch</div><div class="venue"><em>J. ACM 56 (2009)</em><span class="links"><a href="https://fedorvf.github.io/articles/2009/2009e.pdf">PDF</a><a href="https://doi.org/10.1145/1552285.1552286">DOI</a></span></div></div></li>
+    <li><div class="year">2008</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2008/2008b.pdf">Exact algorithms for treewidth and minimum fill-in</a><div class="authors">F. V. Fomin, D. Kratsch, I. Todinca, Y. Villanger</div><div class="venue"><em>SIAM J. Comput. 38 (2008)</em><span class="links"><a href="https://fedorvf.github.io/articles/2008/2008b.pdf">PDF</a><a href="https://doi.org/10.1137/050643350">DOI</a></span></div></div></li>
+    <li><div class="year">2008</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2008/2008g.pdf">Combinatorial bounds via measure and conquer: bounding minimal dominating sets and applications</a><div class="authors">F. V. Fomin, F. Grandoni, A. V. Pyatkin, A. A. Stepanov</div><div class="venue"><em>ACM Trans. Algorithms 5 (2008)</em><span class="links"><a href="https://fedorvf.github.io/articles/2008/2008g.pdf">PDF</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="width">
+  <div class="meta"><div class="num">04</div><h2>Treewidth and width parameters</h2>
+  <p class="blurb">Computing and approximating tree decompositions, branch decompositions and their relatives.</p></div>
+  <ol>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2025/2025e.pdf">Computing tree decompositions with small independence number</a><div class="authors">C. Dallard, F. V. Fomin, P. A. Golovach, T. Korhonen</div><div class="venue"><em>ACM Trans. Algorithms 22 (2025)</em><span class="links"><a href="https://fedorvf.github.io/articles/2025/2025e.pdf">PDF</a><a href="https://doi.org/10.1145/3767730">DOI</a></span></div></div></li>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024c.pdf">Fast FPT-approximation of branchwidth</a><div class="authors">F. V. Fomin, T. Korhonen</div><div class="venue"><em>SIAM J. Comput. 53 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024c.pdf">PDF</a><a href="https://doi.org/10.1137/22M153937X">DOI</a></span></div></div></li>
+    <li><div class="year">2016</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2016/2016c.pdf">A c<sup>k</sup>n 5-approximation algorithm for treewidth</a><div class="authors">H. L. Bodlaender, P. G. Drange, M. S. Dregi, F. V. Fomin, D. Lokshtanov, M. Pilipczuk</div><div class="venue"><em>SIAM J. Comput. 45 (2016)</em><span class="links"><a href="https://fedorvf.github.io/articles/2016/2016c.pdf">PDF</a><a href="https://doi.org/10.1137/130947374">DOI</a></span></div></div></li>
+    <li><div class="year">2012</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2012/2012n.pdf">Treewidth computation and extremal combinatorics</a><div class="authors">F. V. Fomin, Y. Villanger</div><div class="venue"><em>Combinatorica 32 (2012)</em><span class="links"><a href="https://fedorvf.github.io/articles/2012/2012n.pdf">PDF</a><a href="https://doi.org/10.1007/s00493-012-2536-z">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="graphalg">
+  <div class="meta"><div class="num">05</div><h2>Graph algorithms</h2>
+  <p class="blurb">Algorithms that exploit graph structure: directed graphs, H-graphs, low treewidth, metric embeddings and pathwidth of outerplanar graphs.</p></div>
+  <ol>
+    <li><div class="year">2023</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2023/2023c.pdf">Detours in directed graphs</a><div class="authors">F. V. Fomin, P. A. Golovach, W. Lochet, D. Sagunov, S. Saurabh, K. Simonov</div><div class="venue"><em>J. Comput. System Sci. 137 (2023)</em><span class="links"><a href="https://fedorvf.github.io/articles/2023/2023c.pdf">PDF</a><a href="https://doi.org/10.1016/j.jcss.2023.05.001">DOI</a></span></div></div></li>
+    <li><div class="year">2020</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2020/2020a.pdf">On the tractability of optimization problems on H-graphs</a><div class="authors">F. V. Fomin, P. A. Golovach, J.-F. Raymond</div><div class="venue"><em>Algorithmica 82 (2020)</em><span class="links"><a href="https://fedorvf.github.io/articles/2020/2020a.pdf">PDF</a><a href="https://doi.org/10.1007/s00453-020-00692-9">DOI</a></span></div></div></li>
+    <li><div class="year">2018</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2018/2018e.pdf">Fully polynomial-time parameterized computations for graphs and matrices of low treewidth</a><div class="authors">F. V. Fomin, D. Lokshtanov, S. Saurabh, M. Pilipczuk, M. Wrochna</div><div class="venue"><em>ACM Trans. Algorithms 14 (2018)</em><span class="links"><a href="https://fedorvf.github.io/articles/2018/2018e.pdf">PDF</a><a href="https://doi.org/10.1145/3186898">DOI</a></span></div></div></li>
+    <li><div class="year">2013</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2013/2013a.pdf">Distortion is fixed parameter tractable</a><div class="authors">M. R. Fellows, F. V. Fomin, D. Lokshtanov, E. Losievskaja, F. A. Rosamond, S. Saurabh</div><div class="venue"><em>ACM Trans. Comput. Theory 5 (2013)</em><span class="links"><a href="https://fedorvf.github.io/articles/2013/2013a.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2002</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2002/2002b.pdf">Approximation of pathwidth of outerplanar graphs</a><div class="authors">H. L. Bodlaender, F. V. Fomin</div><div class="venue"><em>J. Algorithms 43 (2002)</em><span class="links"><a href="https://fedorvf.github.io/articles/2002/2002b.pdf">PDF</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="modification">
+  <div class="meta"><div class="num">06</div><h2>Graph modification</h2>
+  <p class="blurb">Editing a graph into a target class by few vertex or edge changes: fill-in, interval and other completion problems.</p></div>
+  <ol>
+    <li><div class="year">2026</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2507.08541">ℋ-planarity and parametric extensions: when modulators act globally</a><div class="authors">F. V. Fomin, P. A. Golovach, L. Morelle, D. M. Thilikos</div><div class="venue"><span class="conf">SODA 2026</span><span class="links"><a href="https://arxiv.org/abs/2507.08541">arXiv</a></span></div></div></li>
+    <li><div class="year">2023</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2023/2023e.pdf">A survey of parameterized algorithms and the complexity of edge modification</a><div class="authors">C. Crespelle, P. G. Drange, F. V. Fomin, P. A. Golovach</div><div class="venue"><em>Comput. Sci. Rev. 48 (2023)</em><span class="links"><a href="https://fedorvf.github.io/articles/2023/2023e.pdf">PDF</a><a href="https://doi.org/10.1016/j.cosrev.2023.100556">DOI</a></span></div></div></li>
+    <li><div class="year">2020</div><div class="entry"><a class="title" href="https://arxiv.org/abs/1904.02944">Hitting topological minors is FPT</a><div class="authors">F. V. Fomin, D. Lokshtanov, F. Panolan, S. Saurabh, M. Zehavi</div><div class="venue"><span class="conf">STOC 2020</span><span class="links"><a href="https://arxiv.org/abs/1904.02944">arXiv</a></span></div></div></li>
+    <li><div class="year">2018</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2018/2018d.pdf">Subexponential parameterized algorithm for interval completion</a><div class="authors">I. Bliznets, F. V. Fomin, M. Pilipczuk, M. Pilipczuk</div><div class="venue"><em>ACM Trans. Algorithms 14 (2018)</em><span class="links"><a href="https://fedorvf.github.io/articles/2018/2018d.pdf">PDF</a><a href="https://doi.org/10.1145/3186896">DOI</a></span></div></div></li>
+    <li><div class="year">2015</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2015/2015g.pdf">Exploring the subexponential complexity of completion problems</a><div class="authors">P. G. Drange, F. V. Fomin, M. Pilipczuk, Y. Villanger</div><div class="venue"><em>ACM Trans. Comput. Theory 7 (2015)</em><span class="links"><a href="https://fedorvf.github.io/articles/2015/2015g.pdf">PDF</a><a href="https://doi.org/10.1145/2799640">DOI</a></span></div></div></li>
+    <li><div class="year">2013</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2013/2013d.pdf">Subexponential parameterized algorithm for minimum fill-in</a><div class="authors">F. V. Fomin, Y. Villanger</div><div class="venue"><em>SIAM J. Comput. 42 (2013)</em><span class="links"><a href="https://fedorvf.github.io/articles/2013/2013d.pdf">PDF</a><a href="https://doi.org/10.1137/11085390X">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="metatheorems">
+  <div class="meta"><div class="num">07</div><h2>Algorithmic meta-theorems</h2>
+  <p class="blurb">Logic-based frameworks yielding algorithms for whole problem classes: first-order and CMSO-definable properties, elimination distance, compound logics.</p></div>
+  <ol>
+    <li><div class="year">2026</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2411.14825">What can be computed locally revisited: first-order logic on sparse graphs in distributed computing</a><div class="authors">L. Blin, F. V. Fomin, P. Fraigniaud, S. Gay, P. A. Golovach, P. Montealegre, I. Rapaport, I. Todinca</div><div class="venue"><span class="conf">STOC 2026</span><span class="links"><a href="https://arxiv.org/abs/2411.14825">arXiv</a></span></div></div></li>
+    <li><div class="year">2026</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2507.07975">Finding sparse induced subgraphs on graphs of bounded induced matching treewidth</a><div class="authors">H. L. Bodlaender, F. V. Fomin, T. Korhonen</div><div class="venue"><span class="conf">SODA 2026</span><span class="links"><a href="https://arxiv.org/abs/2507.07975">arXiv</a></span></div></div></li>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2025/2025a.pdf">Compound logics for modification problems</a><div class="authors">F. V. Fomin, P. A. Golovach, I. Sau, G. Stamoulis, D. M. Thilikos</div><div class="venue"><em>ACM Trans. Comput. Log. 26 (2025)</em><span class="links"><a href="https://fedorvf.github.io/articles/2025/2025a.pdf">PDF</a><a href="https://doi.org/10.1145/3696451">DOI</a></span></div></div></li>
+    <li><div class="year">2022</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2022/2022d.pdf">Parameterized complexity of elimination distance to first-order logic properties</a><div class="authors">F. V. Fomin, P. A. Golovach, D. M. Thilikos</div><div class="venue"><em>ACM Trans. Comput. Log. 23 (2022)</em><span class="links"><a href="https://fedorvf.github.io/articles/2022/2022d.pdf">PDF</a><a href="https://doi.org/10.1145/3517129">DOI</a></span></div></div></li>
+    <li><div class="year">2015</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2015/2015d.pdf">Large induced subgraphs via triangulations and CMSO</a><div class="authors">F. V. Fomin, I. Todinca, Y. Villanger</div><div class="venue"><em>SIAM J. Comput. 44 (2015)</em><span class="links"><a href="https://fedorvf.github.io/articles/2015/2015d.pdf">PDF</a><a href="https://doi.org/10.1137/140964801">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="extremal">
+  <div class="meta"><div class="num">08</div><h2>Algorithmic extremal combinatorics</h2>
+  <p class="blurb">Classical extremal bounds of Dirac, Erdős–Gallai, degeneracy and minimum degree turned into algorithms, parameterized by how far a solution goes beyond the guarantee.</p></div>
+  <ol>
+    <li><div class="year">2026</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2403.05943">Path cover, Hamiltonicity, and independence number: an FPT perspective</a><div class="authors">F. V. Fomin, P. A. Golovach, N. Jedličková, J. Kratochvíl, D. Sagunov, K. Simonov</div><div class="venue"><span class="conf">STOC 2026</span><span class="links"><a href="https://arxiv.org/abs/2403.05943">arXiv</a></span></div></div></li>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2025/2025d.pdf">Tree containment above minimum degree is FPT</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Sagunov, K. Simonov</div><div class="venue"><em>ACM Trans. Algorithms 22 (2025)</em><span class="links"><a href="https://fedorvf.github.io/articles/2025/2025d.pdf">PDF</a><a href="https://doi.org/10.1145/3768573">DOI</a></span></div></div></li>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024b.pdf">Longest cycle above Erdős–Gallai bound</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Sagunov, K. Simonov</div><div class="venue"><em>SIAM J. Discrete Math. 38 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024b.pdf">PDF</a><a href="https://doi.org/10.1137/23M1558008">DOI</a></span></div></div></li>
+    <li><div class="year">2022</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2011.03619">Algorithmic extensions of Dirac’s theorem</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Sagunov, K. Simonov</div><div class="venue"><span class="conf">SODA 2022</span><span class="links"><a href="https://arxiv.org/abs/2011.03619">arXiv</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="cycles">
+  <div class="meta"><div class="num">09</div><h2>Cuts and cycles</h2>
+  <p class="blurb">Cut and cycle problems: hedge cuts, packing short cycles, and shortest cycles under submodular costs.</p></div>
+  <ol>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2025/2025f.pdf">Packing short cycles</a><div class="authors">M. Bentert, F. V. Fomin, P. A. Golovach, T. Korhonen, W. Lochet, F. Panolan, M. S. Ramanujan, S. Saurabh, K. Simonov</div><div class="venue"><em>ACM Trans. Algorithms 22 (2025)</em><span class="links"><a href="https://fedorvf.github.io/articles/2025/2025f.pdf">PDF</a><a href="https://doi.org/10.1145/3765285">DOI</a></span></div></div></li>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2410.17641">Fixed-parameter tractability of Hedge Cut</a><div class="authors">F. V. Fomin, P. A. Golovach, T. Korhonen, D. Lokshtanov, S. Saurabh</div><div class="venue"><span class="conf">SODA 2025</span><span class="links"><a href="https://arxiv.org/abs/2410.17641">arXiv</a></span></div></div></li>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024g.pdf">Shortest cycles with monotone submodular costs</a><div class="authors">F. V. Fomin, P. A. Golovach, T. Korhonen, D. Lokshtanov, G. Stamoulis</div><div class="venue"><em>ACM Trans. Algorithms 20 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024g.pdf">PDF</a><a href="https://doi.org/10.1145/3626824">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="graphtheory">
+  <div class="meta"><div class="num">10</div><h2>Graph theory</h2>
+  <p class="blurb">Structural graph theory: contraction obstructions for treewidth and width measures of semi-complete digraphs.</p></div>
+  <ol>
+    <li><div class="year">2019</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2019/2019d.pdf">On width measures and topological problems on semi-complete digraphs</a><div class="authors">F. V. Fomin, M. Pilipczuk</div><div class="venue"><em>J. Combin. Theory Ser. B 138 (2019)</em><span class="links"><a href="https://fedorvf.github.io/articles/2019/2019d.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2011</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2011/2011e.pdf">Contraction obstructions for treewidth</a><div class="authors">F. V. Fomin, P. A. Golovach, D. M. Thilikos</div><div class="venue"><em>J. Combin. Theory Ser. B 101 (2011)</em><span class="links"><a href="https://fedorvf.github.io/articles/2011/2011e.pdf">PDF</a><a href="https://doi.org/10.1016/j.jctb.2011.02.008">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="matroids">
+  <div class="meta"><div class="num">11</div><h2>Matroids and algebraic methods</h2>
+  <p class="blurb">Representative families, matroid tools and algebraic techniques for path, cycle and coloured-path problems.</p></div>
+  <ol>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024k.pdf">Fixed-parameter tractability of Maximum Colored Path and beyond</a><div class="authors">F. V. Fomin, P. A. Golovach, T. Korhonen, K. Simonov, G. Stamoulis</div><div class="venue"><em>ACM Trans. Algorithms 20 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024k.pdf">PDF</a><a href="https://doi.org/10.1145/3674835">DOI</a></span></div></div></li>
+    <li><div class="year">2019</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2019/2019k.pdf">Spanning circuits in regular matroids</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Lokshtanov, S. Saurabh</div><div class="venue"><em>ACM Trans. Algorithms 15 (2019)</em><span class="links"><a href="https://fedorvf.github.io/articles/2019/2019k.pdf">PDF</a><a href="https://doi.org/10.1145/3355629">DOI</a></span></div></div></li>
+    <li><div class="year">2017</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2017/2017b.pdf">Representative families of product families</a><div class="authors">F. V. Fomin, D. Lokshtanov, F. Panolan, S. Saurabh</div><div class="venue"><em>ACM Trans. Algorithms 13 (2017)</em><span class="links"><a href="https://fedorvf.github.io/articles/2017/2017b.pdf">PDF</a><a href="https://doi.org/10.1145/3039243">DOI</a></span></div></div></li>
+    <li><div class="year">2016</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2016/2016b.pdf">Efficient computation of representative families with applications in parameterized and exact algorithms</a><div class="authors">F. V. Fomin, D. Lokshtanov, F. Panolan, S. Saurabh</div><div class="venue"><em>J. ACM 63 (2016)</em><span class="links"><a href="https://fedorvf.github.io/articles/2016/2016b.pdf">PDF</a><a href="https://doi.org/10.1145/2886094">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="clustering">
+  <div class="meta"><div class="num">12</div><h2>Clustering and low-rank approximation</h2>
+  <p class="blurb">Parameterized and approximation algorithms for clustering, fairness and binary matrix approximation.</p></div>
+  <ol>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2025/2025c.pdf">Hybrid k-clustering: blending k-median and k-center</a><div class="authors">F. V. Fomin, P. A. Golovach, T. Inamdar, S. Saurabh, M. Zehavi</div><div class="venue"><em>ACM Trans. Comput. Theory 17 (2025)</em><span class="links"><a href="https://fedorvf.github.io/articles/2025/2025c.pdf">PDF</a><a href="https://doi.org/10.1145/3744252">DOI</a></span></div></div></li>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024h.pdf">On coresets for fair clustering</a><div class="authors">S. Bandyapadhyay, F. V. Fomin, K. Simonov</div><div class="venue"><em>J. Comput. System Sci. 142 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024h.pdf">PDF</a><a href="https://doi.org/10.1016/j.jcss.2024.103506">DOI</a></span></div></div></li>
+    <li><div class="year">2023</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2023/2023b.pdf">How to find a good explanation for clustering?</a><div class="authors">S. Bandyapadhyay, F. V. Fomin, P. A. Golovach, W. Lochet, N. Purohit, K. Simonov</div><div class="venue"><em>Artificial Intelligence 322 (2023)</em><span class="links"><a href="https://fedorvf.github.io/articles/2023/2023b.pdf">PDF</a><a href="https://doi.org/10.1016/j.artint.2023.103948">DOI</a></span></div></div></li>
+    <li><div class="year">2021</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2021/2021e.pdf">Parameterized k-clustering: tractability island</a><div class="authors">F. V. Fomin, P. A. Golovach, K. Simonov</div><div class="venue"><em>J. Comput. System Sci. 117 (2021)</em><span class="links"><a href="https://fedorvf.github.io/articles/2021/2021e.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2020</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2020/2020i.pdf">Approximation schemes for low-rank binary matrix approximation problems</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Lokshtanov, F. Panolan, S. Saurabh</div><div class="venue"><em>ACM Trans. Algorithms 16 (2020)</em><span class="links"><a href="https://fedorvf.github.io/articles/2020/2020i.pdf">PDF</a><a href="https://doi.org/10.1145/3365653">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="combopt">
+  <div class="meta"><div class="num">13</div><h2>Combinatorial optimization</h2>
+  <p class="blurb">Integer programming, diversity of solutions and frequency assignment.</p></div>
+  <ol>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024l.pdf">Diverse collections in matroids and graphs</a><div class="authors">F. V. Fomin, P. A. Golovach, F. Panolan, G. Philip, S. Saurabh</div><div class="venue"><em>Math. Program. 204 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024l.pdf">PDF</a><a href="https://doi.org/10.1007/s10107-023-01959-z">DOI</a></span></div></div></li>
+    <li><div class="year">2023</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2023/2023g.pdf">On the optimality of pseudo-polynomial algorithms for integer programming</a><div class="authors">F. V. Fomin, F. Panolan, M. S. Ramanujan, S. Saurabh</div><div class="venue"><em>Math. Program. 198 (2023)</em><span class="links"><a href="https://fedorvf.github.io/articles/2023/2023g.pdf">PDF</a><a href="https://doi.org/10.1007/s10107-022-01783-x">DOI</a></span></div></div></li>
+    <li><div class="year">2004</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2004/2004f.pdf">Radio labeling with preassigned frequencies</a><div class="authors">H. L. Bodlaender, H. Broersma, F. V. Fomin, A. V. Pyatkin, G. J. Woeginger</div><div class="venue"><em>SIAM J. Optim. 15 (2004)</em><span class="links"><a href="https://fedorvf.github.io/articles/2004/2004f.pdf">PDF</a><a href="https://doi.org/10.1137/S1052623402410181">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="geometry">
+  <div class="meta"><div class="num">14</div><h2>Computational geometry</h2>
+  <p class="blurb">Geometric graphs and geometric optimization: unit disk graphs, terrain guarding, Steiner trees, disk packing, Euclidean embeddings and distance matrices.</p></div>
+  <ol>
+    <li><div class="year">2026</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2603.19447">Algorithms for Euclidean distance matrix completion: exploiting proximity to triviality</a><div class="authors">F. V. Fomin, P. A. Golovach, M. S. Ramanujan, S. Saurabh</div><div class="venue"><span class="conf">SoCG 2026</span><span class="links"><a href="https://arxiv.org/abs/2603.19447">arXiv</a></span></div></div></li>
+    <li><div class="year">2025</div><div class="entry"><a class="title" href="https://arxiv.org/abs/2503.19093">When distances lie: Euclidean embeddings in the presence of outliers and distance violations</a><div class="authors">M. Bentert, F. V. Fomin, P. A. Golovach, M. S. Ramanujan, S. Saurabh</div><div class="venue"><span class="conf">SoCG 2025</span><span class="links"><a href="https://arxiv.org/abs/2503.19093">arXiv</a></span></div></div></li>
+    <li><div class="year">2024</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2024/2024a.pdf">(Re)packing equal disks into rectangle</a><div class="authors">F. V. Fomin, P. A. Golovach, T. Inamdar, S. Saurabh, M. Zehavi</div><div class="venue"><em>Discrete Comput. Geom. 72 (2024)</em><span class="links"><a href="https://fedorvf.github.io/articles/2024/2024a.pdf">PDF</a><a href="https://doi.org/10.1007/s00454-024-00633-1">DOI</a></span></div></div></li>
+    <li><div class="year">2020</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2020/2020e.pdf">Subexponential algorithms for rectilinear Steiner tree and arborescence problems</a><div class="authors">F. V. Fomin, D. Lokshtanov, S. Kolay, F. Panolan, S. Saurabh</div><div class="venue"><em>ACM Trans. Algorithms 16 (2020)</em><span class="links"><a href="https://fedorvf.github.io/articles/2020/2020e.pdf">PDF</a><a href="https://doi.org/10.1145/3381420">DOI</a></span></div></div></li>
+    <li><div class="year">2019</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2019/2019b.pdf">Finding, hitting and packing cycles in subexponential time on unit disk graphs</a><div class="authors">F. V. Fomin, D. Lokshtanov, F. Panolan, S. Saurabh, M. Zehavi</div><div class="venue"><em>Discrete Comput. Geom. 62 (2019)</em><span class="links"><a href="https://fedorvf.github.io/articles/2019/2019b.pdf">PDF</a><a href="https://doi.org/10.1007/s00454-018-00054-x">DOI</a></span></div></div></li>
+    <li><div class="year">2018</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2018/2018f.pdf">Exact algorithms for terrain guarding</a><div class="authors">P. Ashok, F. V. Fomin, S. Kolay, S. Saurabh, M. Zehavi</div><div class="venue"><em>ACM Trans. Algorithms 14 (2018)</em><span class="links"><a href="https://fedorvf.github.io/articles/2018/2018f.pdf">PDF</a><a href="https://doi.org/10.1145/3186897">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="lowerbounds">
+  <div class="meta"><div class="num">15</div><h2>Lower bounds and fine-grained complexity</h2>
+  <p class="blurb">Conditional lower bounds under ETH and related hypotheses, showing known algorithms are essentially optimal, including for clique-width parameterizations, Hamiltonian cycle and coloring, and graph embedding.</p></div>
+  <ol>
+    <li><div class="year">2021</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2021/2021c.pdf">Computation of Hadwiger number and related contraction problems: tight lower bounds</a><div class="authors">F. V. Fomin, D. Lokshtanov, I. Mihajlin, S. Saurabh, M. Zehavi</div><div class="venue"><em>ACM Trans. Comput. Theory 13 (2021)</em><span class="links"><a href="https://fedorvf.github.io/articles/2021/2021c.pdf">PDF</a><a href="https://doi.org/10.1145/3448639">DOI</a></span></div></div></li>
+    <li><div class="year">2019</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2019/2019h.pdf">Clique-width III: Hamiltonian cycle and the odd case of graph coloring</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Lokshtanov, S. Saurabh, M. Zehavi</div><div class="venue"><em>ACM Trans. Algorithms 15 (2019)</em><span class="links"><a href="https://fedorvf.github.io/articles/2019/2019h.pdf">PDF</a><a href="https://doi.org/10.1145/3280824">DOI</a></span></div></div></li>
+    <li><div class="year">2017</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2017/2017d.pdf">Tight lower bounds on graph embedding problems</a><div class="authors">M. Cygan, F. V. Fomin, A. Golovnev, A. S. Kulikov, I. Mihajlin, J. Pachocki, A. Socała</div><div class="venue"><em>J. ACM 64 (2017)</em><span class="links"><a href="https://fedorvf.github.io/articles/2017/2017d.pdf">PDF</a><a href="https://doi.org/10.1145/3051094">DOI</a></span></div></div></li>
+    <li><div class="year">2014</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2014/2014b.pdf">Almost optimal lower bounds for problems parameterized by clique-width</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Lokshtanov, S. Saurabh</div><div class="venue"><em>SIAM J. Comput. 43 (2014)</em><span class="links"><a href="https://fedorvf.github.io/articles/2014/2014b.pdf">PDF</a><a href="https://doi.org/10.1137/130910932">DOI</a></span></div></div></li>
+    <li><div class="year">2010</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2010/2010a.pdf">Intractability of clique-width parameterizations</a><div class="authors">F. V. Fomin, P. A. Golovach, D. Lokshtanov, S. Saurabh</div><div class="venue"><em>SIAM J. Comput. 39 (2010)</em><span class="links"><a href="https://fedorvf.github.io/articles/2010/2010a.pdf">PDF</a></span></div></div></li>
+  </ol>
+</section>
+
+<section id="searching">
+  <div class="meta"><div class="num">16</div><h2>Graph searching and games</h2>
+  <p class="blurb">Pursuit–evasion games on graphs, including hunting an invisible rabbit, and their connections to pathwidth and treewidth.</p></div>
+  <ol>
+    <li><div class="year">2016</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2016/2016g.pdf">How to hunt an invisible rabbit on a graph</a><div class="authors">T. V. Abramovskaya, F. V. Fomin, P. A. Golovach, M. Pilipczuk</div><div class="venue"><em>European J. Combin. 52 (2016)</em><span class="links"><a href="https://fedorvf.github.io/articles/2016/2016g.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2012</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2012/2012c.pdf">Connected graph searching</a><div class="authors">L. Barrière, P. Flocchini, F. V. Fomin, P. Fraigniaud, N. Nisse, N. Santoro, D. M. Thilikos</div><div class="venue"><em>Inform. and Comput. 219 (2012)</em><span class="links"><a href="https://fedorvf.github.io/articles/2012/2012c.pdf">PDF</a></span></div></div></li>
+    <li><div class="year">2009</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2009/2009a.pdf">Nondeterministic graph searching: from pathwidth to treewidth</a><div class="authors">F. V. Fomin, P. Fraigniaud, N. Nisse</div><div class="venue"><em>Algorithmica 53 (2009)</em><span class="links"><a href="https://fedorvf.github.io/articles/2009/2009a.pdf">PDF</a><a href="https://doi.org/10.1007/s00453-007-9041-6">DOI</a></span></div></div></li>
+    <li><div class="year">2008</div><div class="entry"><a class="title" href="https://fedorvf.github.io/articles/2008/2008a.pdf">An annotated bibliography on guaranteed graph searching</a><div class="authors">F. V. Fomin, D. M. Thilikos</div><div class="venue"><em>Theoret. Comput. Sci. 399 (2008)</em><span class="links"><a href="https://fedorvf.github.io/articles/2008/2008a.pdf">PDF</a><a href="https://doi.org/10.1016/j.tcs.2008.02.040">DOI</a></span></div></div></li>
+  </ol>
+</section>
+
+</main>
+
+<footer>
+  <span>Journal entries: journal versions. Conference entries (venue in roman type): proceedings versions, linked to arXiv.</span>
+  <a href="https://fedorvf.github.io/articles/full_fvf_publications.html">All publications →</a>
+</footer>
+
+</div>
+</body>
+</html>
